@@ -1,0 +1,11 @@
+# PhysicalFleet
+
+**Infrastructure to remotely manage, monitor, debug and update intelligent machines in production, from one device to millions.**
+
+PhysicalFleet runs robots and other AI-powered machines in production: fleet management, observability from ROS to the model, alerts, remote terminal and live cameras, OTA updates with phased rollouts and automatic rollback, and built-in security. A lightweight agent runs on any Linux machine.
+
+- Website: https://physicalfleet.io
+- Get started free (up to 3 machines): https://app.physicalfleet.io
+- Docs: https://physicalfleet.io/getting-started
+- Blog: https://physicalfleet.io/blog
+- Contact: contact@physicalfleet.io
