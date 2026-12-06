@@ -12,3 +12,4 @@ PhysicalFleet runs robots and other AI-powered machines in production: fleet man
 
 ## Open-source tools
 - [jetson_guides](https://github.com/PhysicalFleet/jetson_guides): an index of deep, source-checked NVIDIA Jetson setup guides (JetPack 6 and 7) with the key commands. Full guides at https://physicalfleet.io/jetson
+- [jetson_hardening](https://github.com/PhysicalFleet/jetson_hardening): audit and harden an NVIDIA Jetson in one command. A score, a plain explanation of every risk, and one-click fixes with a preview and an undo.
