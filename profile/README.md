@@ -9,3 +9,6 @@ PhysicalFleet runs robots and other AI-powered machines in production: fleet man
 - Docs: https://physicalfleet.io/getting-started
 - Blog: https://physicalfleet.io/blog
 - Contact: contact@physicalfleet.io
+
+## Open-source tools
+- [jetson_guides](https://github.com/PhysicalFleet/jetson_guides): an index of deep, source-checked NVIDIA Jetson setup guides (JetPack 6 and 7) with the key commands. Full guides at https://physicalfleet.io/jetson
